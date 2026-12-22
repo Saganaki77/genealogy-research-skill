@@ -60,6 +60,11 @@ verify → conclude.** A conclusion is only ever as good as the coverage underne
 - When spending from a finite quota (download credits, per-page fees), state the balance
   and the exact expected count first, review what each batch actually proved before
   buying the next, and re-confirm if the real count exceeds the estimate.
+- **The bought-document rule:** tag every document you obtain — above all one that was
+  *paid for* — in that person's notes and in the master tracker (§11) with a plain
+  statement of **what it proves**, so a collaborator researching the same person can
+  copy it instead of paying again. If the document is handwritten, include a
+  transcription and say in the note that one is included.
 
 ## 3. Inventory the whole site; "not filmed" is not "not online"
 
@@ -168,6 +173,9 @@ for a crucial link.
   underneath it; a closure whose coverage doesn't hold gets reopened on the spot.
 - Never state a confidence figure without naming, in the same breath, the underlying
   document and how it was verified. No figure at all rests on an unverified read.
+- **Keep three states apart:** a proved link is not a complete line, and a complete
+  line is not a finished case. Say which state a line is actually in; never call a
+  line "done" on the strength of one proved link.
 
 ## 9. Unfinished searches stay open; walls get researched, not ground
 
@@ -195,6 +203,12 @@ for a crucial link.
   member's records may state the relationship the target's own records never do. Keep a
   candidate open and dig deeper when no link has surfaced yet, instead of ruling the
   candidate out for that absence alone.
+- **Work land by geography, not by number:** a section's true neighbors are the
+  **eight sections physically around it** — not the numerically adjacent sections —
+  and for a section on a township edge, include the adjoining sections of the
+  neighboring township. When researching a family's land, pull deeds and records for
+  the geographic neighbor sections too: neighbors were often kin, sureties, or
+  witnesses.
 
 ## 10. Naming and filing standard
 
@@ -262,3 +276,16 @@ for a crucial link.
 10. File by type tag; transcriptions apart from originals; originals never modified.
 11. One master tracker, a folder index per folder, a checklist per person — and
     enslaved people notated by name, exactly as written.
+12. Tag every obtained document — above all a paid one — with what it proves, so no
+    collaborator pays for it twice.
+13. A proved link ≠ a complete line ≠ a finished case. Say which state a line is in.
+14. Land by geography: the eight sections physically around a family's section are
+    the neighbor set, across township lines too.
+
+---
+
+*Credits: the bought-document rule (§2), the three states of a line (§8), and the
+land-by-geography rule (§9) were contributed by **Nora I. Kline**, from her
+*Lineage Proof Method* skill, shared freely with attribution — thank you, Nora.
+Everything else here is the author's own method, distilled from his research
+practice and error history.*
