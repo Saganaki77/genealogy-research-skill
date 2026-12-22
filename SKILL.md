@@ -90,6 +90,13 @@ verify → conclude.** A conclusion is only ever as good as the coverage underne
   screenshot where downloads are metered (never spend a metered download credit without
   explicit approval). A read-and-transcribe-only find is unfinished. Verify the captured
   file exists and opens before calling it captured.
+- **Capture quality is part of the record.** Prefer the highest-quality image available —
+  a direct download of the full-resolution scan over a viewer print, a viewer print over
+  a screenshot. Record the capture method (direct download / viewer print / screenshot)
+  on the tracker row for every capture. A lower-quality capture is a placeholder, never
+  a finished original: flag it on the tracker for later high-quality recapture, and
+  never let it silently pass as final — a disputed word on a crucial page can turn on
+  letter strokes that only the full-resolution image preserves.
 - The capture pipeline, completed in one step for every find:
   1. Capture the image.
   2. Notate the full citation plus a stable locator (repository, collection,
@@ -281,6 +288,9 @@ for a crucial link.
 13. A proved link ≠ a complete line ≠ a finished case. Say which state a line is in.
 14. Land by geography: the eight sections physically around a family's section are
     the neighbor set, across township lines too.
+15. Capture quality counts: take the highest-quality image available, record the
+    capture method on the tracker, and flag every lower-quality capture for
+    high-quality recapture — never let a screenshot pass as a finished original.
 
 ---
 
