@@ -94,12 +94,9 @@ verify → conclude.** A conclusion is only ever as good as the coverage underne
   a direct download of the full-resolution scan over a viewer print, a viewer print over
   a screenshot. Record the capture method (direct download / viewer print / screenshot)
   on the tracker row for every capture, and label the file itself as a screenshot or
-  viewer print when that is what it is, so the lower quality is visible wherever the
-  file is seen. A lower-quality capture is a placeholder, never a finished original:
-  flag it for later high-quality recapture, and go back and download the full-quality
-  image whenever a download route becomes available. Never let a screenshot silently
-  pass as final — a disputed word on a crucial page can turn on letter strokes that
-  only the full-resolution image preserves.
+  viewer print when that is what it is. A lower-quality capture is a placeholder, never a finished original:
+  flag it for high-quality recapture, and go back and download the full-quality
+  image whenever a download route becomes available.
 - The capture pipeline, completed in one step for every find:
   1. Capture the image.
   2. Notate the full citation plus a stable locator (repository, collection,
