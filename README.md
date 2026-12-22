@@ -101,8 +101,17 @@ that feel strict: they are strict because the loose version already failed once.
 
 The full rules, with the reasoning behind each, are in [SKILL.md](SKILL.md).
 
+## Contributing
+
+Improvements are welcome — this skill grows the way it was built, one real
+research failure at a time. Open an Issue with a suggestion, or fork the
+repository and send a Pull Request with the change itself. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for how, and for the ground rules
+(no one's family in the skill; every rule earns its place).
+
 ## License
 
-Free to use and share with attribution. Take it, adapt it to your family and your
-tools, and pass it on — a family tree is only as strong as the documents holding up
-its roots.
+MIT — see [LICENSE](LICENSE). Free to use, copy, modify, and share, with the
+copyright notice kept attached. Take it, adapt it to your family and your
+tools, and pass it on — a family tree is only as strong as the documents
+holding up its roots.
