@@ -93,10 +93,13 @@ verify → conclude.** A conclusion is only ever as good as the coverage underne
 - **Capture quality is part of the record.** Prefer the highest-quality image available —
   a direct download of the full-resolution scan over a viewer print, a viewer print over
   a screenshot. Record the capture method (direct download / viewer print / screenshot)
-  on the tracker row for every capture. A lower-quality capture is a placeholder, never
-  a finished original: flag it on the tracker for later high-quality recapture, and
-  never let it silently pass as final — a disputed word on a crucial page can turn on
-  letter strokes that only the full-resolution image preserves.
+  on the tracker row for every capture, and label the file itself as a screenshot or
+  viewer print when that is what it is, so the lower quality is visible wherever the
+  file is seen. A lower-quality capture is a placeholder, never a finished original:
+  flag it for later high-quality recapture, and go back and download the full-quality
+  image whenever a download route becomes available. Never let a screenshot silently
+  pass as final — a disputed word on a crucial page can turn on letter strokes that
+  only the full-resolution image preserves.
 - The capture pipeline, completed in one step for every find:
   1. Capture the image.
   2. Notate the full citation plus a stable locator (repository, collection,
@@ -289,8 +292,9 @@ for a crucial link.
 14. Land by geography: the eight sections physically around a family's section are
     the neighbor set, across township lines too.
 15. Capture quality counts: take the highest-quality image available, record the
-    capture method on the tracker, and flag every lower-quality capture for
-    high-quality recapture — never let a screenshot pass as a finished original.
+    capture method on the tracker, label the file itself when it is a screenshot or
+    viewer print, and go back and download the full-quality image when you can —
+    never let a screenshot pass as a finished original.
 
 ---
 
