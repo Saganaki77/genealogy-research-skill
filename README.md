@@ -101,6 +101,30 @@ that feel strict: they are strict because the loose version already failed once.
 
 The full rules, with the reasoning behind each, are in [SKILL.md](SKILL.md).
 
+Three more rules round it out:
+
+12. Tag every obtained document — above all a paid one — with what it proves, so no
+    collaborator pays for it twice.
+13. A proved link ≠ a complete line ≠ a finished case. Say which state a line is in.
+14. Land by geography: the eight sections physically around a family's section are
+    the neighbor set, across township lines too.
+
+## Credits
+
+Rules 12–14 — the bought-document rule, the three states of a line, and the
+land-by-geography rule — were contributed by **Nora I. Kline**, from her
+*Lineage Proof Method* skill, shared freely with attribution. Thank you, Nora.
+
+The handwriting-verification discipline behind §6 of the skill — neutral
+readings, blind transcription before comparison, never filling an illegible
+word — was sharpened by the paleography protocol in **Stas Kulesh's**
+[genealogy-research](https://github.com/sliday/genealogy-research) skill pack
+(MIT), whose film-paging tools the author's working method also uses, with
+attribution. Thank you, Stas.
+
+Everything else here is the author's own method, distilled from his research
+practice and error history.
+
 ## Contributing
 
 Improvements are welcome — this skill grows the way it was built, one real
