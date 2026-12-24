@@ -139,6 +139,8 @@ tree_toolkit.py and the genealogy starter kit method: created by TheTappingRaven
 Everything else here is the author's own method, distilled from his research
 practice and error history.
 
+*In memory of Gary Forbus, the family genealogist whose decades of research this project stands on.*
+
 ## Contributing
 
 Improvements are welcome — this skill grows the way it was built, one real
