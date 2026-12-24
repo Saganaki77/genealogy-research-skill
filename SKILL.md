@@ -260,6 +260,64 @@ for a crucial link.
 
 ---
 
+## 12. One living brief per research question
+
+Long hunts outlive any conversation, and an assistant's memory of them drifts:
+details get dropped, a person falls out of the picture, two reads of the same
+record quietly contradict each other. The fix is a single document that *is*
+the hunt.
+
+- For every open research question — a person's origin, a maiden name, a
+  parent link — keep **one living brief**: the exact question; every proven
+  fact with its locator; the people in the target's circle; every search with
+  its coverage and verdict; dead ends marked do-not-rerun; open lanes in
+  payoff order; and a corrections log.
+- **Update it in the same session as every find, negative, or correction.**
+  If it isn't in the brief, it didn't happen. Write details and dates in
+  whole — the detail you summarize away is the one the hunt needs later.
+- Answer questions about the hunt's state from the brief, not from
+  recollection, and re-read it whenever you return to the hunt.
+- **Audit it periodically** against the underlying files, logs, and notes,
+  and fold in everything it missed. When two sources contradict, flag the
+  conflict in the brief as unresolved — never settle it silently by
+  preferring the newer read.
+
+*Why this rule exists: the first brief built under it was audited the same
+night, and the audit recovered a record the build had dropped, two whole
+people missing from the picture, and a direct conflict between two reads of
+how a key lawsuit ended — none of which the chat memory alone would have
+caught.*
+
+---
+
+## 13. Never accept an access wall at face value — check the back doors first
+
+A "Center-only," "affiliate-only," or "reading-room-only" label on a record set is
+a claim to test, not a conclusion. Before any record goes on a physical trip list
+— and before telling a collaborator "we have to go there" — check whether the
+SAME records can be reached from home:
+
+1. **The holding archive's own website.** State and county archives increasingly
+   publish the very books FamilySearch filmed (e.g., a state archives land-records
+   portal can replace an entire county's deed books and indexes).
+2. **Subscription collections.** Ancestry and others carry many of the same
+   church registers, probate sets, and meeting records under different collection
+   names — check the archive's own published list of what it licensed and where.
+3. **Free scans of the same books.** Internet Archive, HathiTrust, and Google
+   Books hold published versions of many registers and record books.
+4. **Published transcripts and abstracts.** A printed transcript is not the
+   original — but it answers the name-hunting question today, and reserves the
+   trip for the one page that turns out to matter.
+5. **Other repositories' digitizations** of the same record set.
+
+Report per item: back door found or not, where, whether it carries the SAME
+content as the locked version or only a partial / transcript / index version, and
+the access terms (free, subscription, account). An item is genuinely
+location-only only after this check comes back empty — and say which doors were
+actually checked, the same as any other negative search.
+
+---
+
 ## The method in one page
 
 1. Check holdings and earlier researchers' catalogs before searching; their claims are
@@ -270,7 +328,7 @@ for a crucial link.
    never means "not online" — check the custodian's own digitization.
 4. Originals, not indexes. Capture the image at the find, with its full citation and
    stable link, in the same step.
-5. A court case is an instrument set across several books; holding one piece is not
+5. A court case is an instrument set across several books; holding one piece is no
    holding the case. Full dives are for crucial links only.
 6. Transcriptions are drafts. Neutral briefings, `[illegible]` never filled, exact quotes
    for load-bearing fields, blind read first and comparison second. Verified = image +
@@ -292,6 +350,14 @@ for a crucial link.
     capture method on the tracker, label the file itself when it is a screenshot or
     viewer print, and go back and download the full-quality image when you can —
     never let a screenshot pass as a finished original.
+16. One living brief per research question, updated the same session as every
+    find and audited against the files — if it isn't in the brief, it didn't
+    happen, and a contradiction gets flagged, never silently settled.
+17. Never accept an access wall at face value: before any "Center-only" record
+    goes on a trip list, check the back doors — the holding archive's own site,
+    subscription collections, free scans, published transcripts — and report
+    whether each carries the same content or only part of it.
+    
 
 ---
 
