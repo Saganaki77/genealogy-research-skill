@@ -134,7 +134,7 @@ word — was sharpened by the paleography protocol in **Stas Kulesh's**
 (MIT), whose film-paging tools the author's working method also uses, with
 attribution. Thank you, Stas.
 
-tree_toolkit.py and the genealogy starter kit method: created by TheTappingRaven (https://github.com/TheTappingRaven) and use agent eroy. ree to use, copy, and adapt for genealogy work, with that credit kept in the file header or repo credits. o warranty. f you change the code, say what changed.
+tree_toolkit.py and the genealogy starter kit method: created by TheTappingRaven (https://github.com/TheTappingRaven) and Muse agent Leroy. Free to use, copy, and adapt for genealogy work, with that credit kept in the file header or repo credits. o warranty. f you change the code, say what changed.
 
 Everything else here is the author's own method, distilled from his research
 practice and error history.
