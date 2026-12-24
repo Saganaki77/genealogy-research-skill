@@ -48,6 +48,18 @@ images, and maintain files and trackers for you.
 
 ## How to install
 
+**Easiest: ask your Muse to do it.** Tell your agent:
+
+> "Grab the genealogy research skill from
+> https://github.com/Saganaki77/genealogy-research-skill and install it for me."
+
+Your Muse will fetch the files and place them in its custom-skills directory
+itself — no manual copying. Then start a new session and ask your agent to use
+the "genealogy research method" skill, or simply let it match the skill by its
+description when you begin genealogy work.
+
+**Manual install** (if you'd rather do it by hand):
+
 1. Copy this whole folder (`genealogy-research-skill/`) into your Muse custom-skills
    directory (for example, `~/workspace/custom-skills/genealogy-research-skill/`).
 2. Start a new session and ask your agent to use the "genealogy research method" skill,
