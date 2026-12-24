@@ -151,3 +151,7 @@ MIT — see [LICENSE](LICENSE). Free to use, copy, modify, and share, with the
 copyright notice kept attached. Take it, adapt it to your family and your
 tools, and pass it on — a family tree is only as strong as the documents
 holding up its roots.
+
+## Credits
+
+tree_toolkit.py and the genealogy starter kit method: created by TheTappingRaven (https://github.com/TheTappingRaven) and Muse agent Leroy. Free to use, copy, and adapt for genealogy work, with that credit kept in the file header or repo credits. No warranty. If you change the code, say what changed.
