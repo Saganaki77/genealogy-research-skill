@@ -321,7 +321,7 @@ actually checked, the same as any other negative search.
 
 ## 14. Two cold reads for every load-bearing transcription
 
-A single reader reads what they expect to see. This rule exists because of a will in which a granddaughter's surname — written "free" — was first read as the word "five," turning her £10 legacy into an invented £15, and the error survived a later "correction" that re-checked only the amount against the existing transcript. When the original was finally pulled, the the correcting reader over-read the same word as "foree," a phonetic Ferree, and built a family connection on it — until a letter-by-letter challenge, comparing the word against the same scribe's "forbis" on the same page, settled it: f-r-e-e, no "o." Both errors were expectation reading ink; only the cold, letter-level process caught them. The readers were not careless; the process was.
+A single reader reads what they expect to see. This rule exists because of a will in which a granddaughter's surname — written "free" — was first read as the word "five," turning her £10 legacy into an invented £15, and the error survived a later "correction" that re-checked only the amount against the existing transcript. When the original was finally pulled, the correcting reader over-read the same word as "foree," a phonetic Ferree, and built a family connection on it — until a letter-by-letter challenge, comparing the word against the same scribe's "forbis" on the same page, settled it: f-r-e-e, no "o." Both errors were expectation reading ink; only the cold, letter-level process caught them. The readers were not careless; the process was.
 
 1. **Two independent cold reads.** Every transcription a conclusion will rest on gets read twice, independently — and neither reader sees the other's text first. Where the reads disagree, the page decides, at letter-level zoom. Never average two reads, and never let the earlier text arbitrate.
 
@@ -374,7 +374,7 @@ A single reader reads what they expect to see. This rule exists because of a wil
     subscription collections, free scans, published transcripts — and report
     whether each carries the same content or only part of it.
 
-    18. Two cold reads for every load-bearing transcription: independent readers, neither shown the other's text; names and numbers letter by letter, with ambiguous letters recorded a ambiguous;  no intserpreations glossed into the text; any challenge re-reads the whole document cold; the indexer's reading reconciled against the page; single-read transcriptions treated as unverified until re-read.
+    18. Two cold reads for every load-bearing transcription: independent readers, neither shown the other's text; names and numbers letter by letter, with ambiguous letters recorded as ambiguous; no interpretations glossed into the text; any challenge re-reads the whole document cold; the indexer's reading reconciled against the page; single-read transcriptions treated as unverified until re-read.
     
 
 ---
