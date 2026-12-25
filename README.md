@@ -3,7 +3,7 @@
 ## What this is
 
 A working method for evidence-grade genealogy research, written as a skill for an
-AI agent — Muse, Grok, Gemini, or any other agent that can browse record sites,
+AI agent — Muse, Claude, Grok, Gemini, or any other agent that can browse record sites,
 read document images, and keep files between sessions. It isn't tied to one
 platform: it was developed with Muse and is also used with a Grok agent. (A
 chat-only tool, like plain ChatGPT, can follow the method as a checklist, but it
@@ -54,7 +54,7 @@ images, and maintain files and trackers for you.
 
 ## How to install
 
-**Easiest: ask your agent to do it.** Tell your agent — Muse, Grok, Gemini,
+**Easiest: ask your agent to do it.** Tell your agent — Muse, Claude, Grok, Gemini,
 whichever you use:
 
 > "Grab the genealogy research skill from
