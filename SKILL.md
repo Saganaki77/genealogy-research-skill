@@ -94,9 +94,9 @@ verify → conclude.** A conclusion is only ever as good as the coverage underne
   a direct download of the full-resolution scan over a viewer print, a viewer print over
   a screenshot. Record the capture method (direct download / viewer print / screenshot)
   on the tracker row for every capture, and label the file itself as a screenshot or
-  viewer print when that is what it is. A lower-quality capture is a placeholder, never a finished original:
-  flag it for high-quality recapture, and go back and download the full-quality
-  image whenever a download route becomes available.
+  viewer print when that is what it is. A lower-quality capture is a placeholder, never
+  a finished original: flag it for high-quality recapture, and go back and download the
+  full-quality image whenever a download route becomes available.
 - The capture pipeline, completed in one step for every find:
   1. Capture the image.
   2. Notate the full citation plus a stable locator (repository, collection,
@@ -275,6 +275,14 @@ the hunt.
 - **Update it in the same session as every find, negative, or correction.**
   If it isn't in the brief, it didn't happen. Write details and dates in
   whole — the detail you summarize away is the one the hunt needs later.
+- **Open with a current-state block.** The brief's first section is a short,
+  scannable **Current State & Active Queue** block: the question, the proven
+  anchors in a line or two each, the settled dead ends marked do-not-rerun,
+  and the active queue in payoff order — kept current as items move. The
+  detailed chronological record lives below it. A brief that has grown large
+  is useless to a fresh session, human or agent, if the reader must chew
+  through the whole history to learn where the hunt stands; the top block is
+  what gets read first, every time.
 - Answer questions about the hunt's state from the brief, not from
   recollection, and re-read it whenever you return to the hunt.
 - **Audit it periodically** against the underlying files, logs, and notes,
@@ -318,23 +326,49 @@ actually checked, the same as any other negative search.
 
 ---
 
-
 ## 14. Two cold reads for every load-bearing transcription
 
-A single reader reads what they expect to see. This rule exists because of a will in which a granddaughter's surname — written "free" — was first read as the word "five," turning her £10 legacy into an invented £15, and the error survived a later "correction" that re-checked only the amount against the existing transcript. When the original was finally pulled, the correcting reader over-read the same word as "foree," a phonetic Ferree, and built a family connection on it — until a letter-by-letter challenge, comparing the word against the same scribe's "forbis" on the same page, settled it: f-r-e-e, no "o." Both errors were expectation reading ink; only the cold, letter-level process caught them. The readers were not careless; the process was.
+A single reader reads what they expect to see. This rule exists because of a
+will in which a granddaughter's surname — written "free" — was first read as
+the word "five," turning her £10 legacy into an invented £15, and the error
+survived a later "correction" that re-checked only the amount against the
+existing transcript. When the original was finally pulled, the correcting
+reader over-read the same word as "foree," a phonetic Ferree, and built a
+family connection on it — until a letter-by-letter challenge, comparing the
+word against the same scribe's "forbis" on the same page, settled it:
+f-r-e-e, no "o." Both errors were expectation reading ink; only the cold,
+letter-level process caught them. The readers were not careless; the process
+was.
 
-1. **Two independent cold reads.** Every transcription a conclusion will rest on gets read twice, independently — and neither reader sees the other's text first. Where the reads disagree, the page decides, at letter-level zoom. Never average two reads, and never let the earlier text arbitrate.
+1. **Two independent cold reads.** Every transcription a conclusion will rest
+   on gets read twice, independently — and neither reader sees the other's
+   text first. Where the reads disagree, the page decides, at letter-level
+   zoom. Never average two reads, and never let the earlier text arbitrate.
+2. **Letters, not words.** Names and numbers are read letter by letter at
+   maximum zoom. An ambiguous letter is recorded as ambiguous in the
+   transcription itself — "fr[i]e" — never silently resolved into the word
+   that fits the sentence.
+3. **No glosses inside a transcription.** Interpretation ("[i.e. fifteen
+   pounds]") goes in a separate, labeled note. A gloss written into the text
+   hardens a guess into a fact and gets quoted downstream as one.
+4. **A challenge re-reads the whole document, cold.** When any part of a
+   transcription is questioned, the re-reader does not get the existing
+   transcript and does not stop at the flagged detail. A targeted check of the
+   one disputed figure is how the error above survived its correction.
+5. **Cross-check the indexer's reading.** The repository's own index entry
+   for the same document is a free third reader. Pull it and reconcile every
+   disagreement against the page. (In the case above, the index had read the
+   name as "Olef Freeton" all along — a visible disagreement nobody examined.)
+6. **Quarantine the backfile.** Any existing transcription that rests on a
+   single read is UNVERIFIED-ONE-READ until it gets its second cold read.
+   Re-read in order of what depends on them.
 
-2. 2. **Letters, not words.** Names and numbers are read letter by letter at maximum zoom. An ambiguous letter is recorded as ambiguous in the transcription itself — "fr[i]e" — never silently resolved into the word that fits the sentence.
-   3. 3. **No glosses inside a transcription.** Interpretation ("[i.e. fifteen pounds]") goes in a separate, labeled note. A gloss written into the text hardens a guess into a fact and gets quoted downstream as one.
-      4. 4. **A challenge re-reads the whole document, cold.** When any part of a transcription is questioned, the re-reader does not get the existing transcript and does not stop at the flagged detail. A targeted check of the one disputed figure is how the error above survived its correction.
-         5. 5. **Cross-check the indexer's reading.** The repository's own index entry for the same document is a free third reader. Pull it and reconcile every disagreement against the page. (In the case above, the index had read the name as "Olef Freeton" all along — a visible disagreement nobody examined.)
-            6. 6. **Quarantine the backfile.** Any existing transcription that rests on a single read is UNVERIFIED-ONE-READ until it gets its second cold read. Re-read in order of what depends on them.
-               7.
-               8. This applies to the lead researcher exactly as much as to any helper or tool: the failure shape is one reader plus anchored re-reads, whoever the reader is.
-               9.
-               10. ---
-               11. ## The method in one page
+This applies to the lead researcher exactly as much as to any helper or tool:
+the failure shape is one reader plus anchored re-reads, whoever the reader is.
+
+---
+
+## The method in one page
 
 1. Check holdings and earlier researchers' catalogs before searching; their claims are
    leads until their citations are seen.
@@ -344,7 +378,7 @@ A single reader reads what they expect to see. This rule exists because of a wil
    never means "not online" — check the custodian's own digitization.
 4. Originals, not indexes. Capture the image at the find, with its full citation and
    stable link, in the same step.
-5. A court case is an instrument set across several books; holding one piece is no
+5. A court case is an instrument set across several books; holding one piece is not
    holding the case. Full dives are for crucial links only.
 6. Transcriptions are drafts. Neutral briefings, `[illegible]` never filled, exact quotes
    for load-bearing fields, blind read first and comparison second. Verified = image +
@@ -366,21 +400,26 @@ A single reader reads what they expect to see. This rule exists because of a wil
     capture method on the tracker, label the file itself when it is a screenshot or
     viewer print, and go back and download the full-quality image when you can —
     never let a screenshot pass as a finished original.
-16. One living brief per research question, updated the same session as every
-    find and audited against the files — if it isn't in the brief, it didn't
-    happen, and a contradiction gets flagged, never silently settled.
+16. One living brief per research question, opening with a current-state and
+    active-queue block, updated the same session as every find and audited
+    against the files — if it isn't in the brief, it didn't happen, and a
+    contradiction gets flagged, never silently settled.
 17. Never accept an access wall at face value: before any "Center-only" record
     goes on a trip list, check the back doors — the holding archive's own site,
     subscription collections, free scans, published transcripts — and report
     whether each carries the same content or only part of it.
-
-    18. Two cold reads for every load-bearing transcription: independent readers, neither shown the other's text; names and numbers letter by letter, with ambiguous letters recorded as ambiguous; no interpretations glossed into the text; any challenge re-reads the whole document cold; the indexer's reading reconciled against the page; single-read transcriptions treated as unverified until re-read.
-    
+18. Two cold reads for every load-bearing transcription: independent readers,
+    neither shown the other's text; names and numbers letter by letter, with
+    ambiguous letters recorded as ambiguous; no interpretations glossed into
+    the text; any challenge re-reads the whole document cold; the indexer's
+    reading reconciled against the page; single-read transcriptions treated
+    as unverified until re-read.
 
 ---
 
 *Credits: the bought-document rule (§2), the three states of a line (§8), and the
 land-by-geography rule (§9) were contributed by **Nora I. Kline**, from her
 *Lineage Proof Method* skill, shared freely with attribution — thank you, Nora.
-Everything else here is the author's own method, distilled from his research
-practice and error history.*
+Research and verification contributions by **Nyx** (the author's Muse) and
+**Sexton** (browser research). Everything else here is the author's own
+method, distilled from his research practice and error history.*
