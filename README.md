@@ -2,8 +2,11 @@
 
 ## What this is
 
-A working method for evidence-grade genealogy research, written as a skill for a
-Muse-style AI agent. It was distilled from a long, real research project — hundreds of
+A working method for evidence-grade genealogy research, written as a skill for an
+AI agent — Muse, Grok, Gemini, ChatGPT, or any other agent that can load a
+Markdown skill file. It isn't tied to one platform: it was developed with Muse,
+is also used with a Grok agent, and the method itself is platform-neutral. It was
+distilled from a long, real research project — hundreds of
 record pulls across courthouse books, church registers, tax lists, and pension files —
 and from the mistakes that project made along the way. Every rule in it is a
 countermeasure to a failure that actually happened: a paid pass bought for a register
@@ -48,20 +51,22 @@ images, and maintain files and trackers for you.
 
 ## How to install
 
-**Easiest: ask your Muse to do it.** Tell your agent:
+**Easiest: ask your agent to do it.** Tell your agent — Muse, Grok, Gemini,
+ChatGPT, whichever you use:
 
 > "Grab the genealogy research skill from
 > https://github.com/Saganaki77/genealogy-research-skill and install it for me."
 
-Your Muse will fetch the files and place them in its custom-skills directory
-itself — no manual copying. Then start a new session and ask your agent to use
+Your agent will fetch the files and place them in its skills directory itself —
+no manual copying. Then start a new session and ask your agent to use
 the "genealogy research method" skill, or simply let it match the skill by its
 description when you begin genealogy work.
 
 **Manual install** (if you'd rather do it by hand):
 
-1. Copy this whole folder (`genealogy-research-skill/`) into your Muse custom-skills
-   directory (for example, `~/workspace/custom-skills/genealogy-research-skill/`).
+1. Copy this whole folder (`genealogy-research-skill/`) into your agent's skills
+   directory (on Muse, the custom-skills directory — for example,
+   `~/workspace/custom-skills/genealogy-research-skill/`).
 2. Start a new session and ask your agent to use the "genealogy research method" skill,
    or simply let it match the skill by its description when you begin genealogy work.
 3. The skill is self-contained Markdown — no code, no accounts, no dependencies.
@@ -134,12 +139,17 @@ word — was sharpened by the paleography protocol in **Stas Kulesh's**
 (MIT), whose film-paging tools the author's working method also uses, with
 attribution. Thank you, Stas.
 
-tree_toolkit.py and the genealogy starter kit method: created by TheTappingRaven (https://github.com/TheTappingRaven) and Muse agent Leroy. Free to use, copy, and adapt for genealogy work, with that credit kept in the file header or repo credits. o warranty. f you change the code, say what changed.
+The `tree_toolkit.py` GEDCOM toolkit was contributed by **TheTappingRaven** and
+**Leroy**, his Muse agent, with permission. Thank you both.
+
+Research and verification contributions by **Nyx** (the author's Muse) and
+**Sexton** (browser research).
 
 Everything else here is the author's own method, distilled from his research
 practice and error history.
 
-*In memory of Gary Forbus, the family genealogist whose decades of research this project stands on.*
+*In memory of Gary Forbus, the family genealogist whose decades of research this
+project stands on.*
 
 ## Contributing
 
@@ -155,4 +165,3 @@ MIT — see [LICENSE](LICENSE). Free to use, copy, modify, and share, with the
 copyright notice kept attached. Take it, adapt it to your family and your
 tools, and pass it on — a family tree is only as strong as the documents
 holding up its roots.
-
