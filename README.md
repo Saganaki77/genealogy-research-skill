@@ -3,9 +3,12 @@
 ## What this is
 
 A working method for evidence-grade genealogy research, written as a skill for an
-AI agent — Muse, Grok, Gemini, ChatGPT, or any other agent that can load a
-Markdown skill file. It isn't tied to one platform: it was developed with Muse,
-is also used with a Grok agent, and the method itself is platform-neutral. It was
+AI agent — Muse, Grok, Gemini, or any other agent that can browse record sites,
+read document images, and keep files between sessions. It isn't tied to one
+platform: it was developed with Muse and is also used with a Grok agent. (A
+chat-only tool, like plain ChatGPT, can follow the method as a checklist, but it
+can't browse records or keep your files, so it can't run the skill the way an
+agent can.) It was
 distilled from a long, real research project — hundreds of
 record pulls across courthouse books, church registers, tax lists, and pension files —
 and from the mistakes that project made along the way. Every rule in it is a
@@ -52,7 +55,7 @@ images, and maintain files and trackers for you.
 ## How to install
 
 **Easiest: ask your agent to do it.** Tell your agent — Muse, Grok, Gemini,
-ChatGPT, whichever you use:
+whichever you use:
 
 > "Grab the genealogy research skill from
 > https://github.com/Saganaki77/genealogy-research-skill and install it for me."

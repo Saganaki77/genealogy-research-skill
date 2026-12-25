@@ -23,9 +23,11 @@ Apply the rules in order: **check holdings → check catalogs → search → cap
 verify → conclude.** A conclusion is only ever as good as the coverage underneath it.
 
 This skill is platform-neutral: it works with any AI agent that can browse record
-sites, read document images, and maintain files — Muse, Grok, Gemini, ChatGPT,
-and others. It was developed with Muse and is also in use with a Grok agent; no
-rule in it depends on a particular platform.
+sites, read document images, and maintain files — Muse, Grok, Gemini, and
+others. It was developed with Muse and is also in use with a Grok agent; no
+rule in it depends on a particular platform. A chat-only tool can follow the
+method as a checklist, but it cannot run the searches, captures, and filing the
+rules assume.
 
 ---
 
